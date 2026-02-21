@@ -1,0 +1,12 @@
+class oneC{
+	public static void main(String ars[]){
+		System.out.println("hi");
+	}
+}
+
+class Two{
+	public static void main(String ars[]){
+		System.out.println("hi");
+		oneC.main(new String[]{});
+	}
+}

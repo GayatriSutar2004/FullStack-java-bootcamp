@@ -1,0 +1,19 @@
+ /*
+	we dont need a class to implement the interface no implements interface required.
+ */
+ 
+ interface LambadaCal10{
+	void result(int a,int b);
+}
+
+//tradional way of implementing an interface
+class UseLambadaCal10 implements LambadaCal10{
+	public void result(int a,int b){
+		System.out.println(a+b);
+	}
+	
+	public static void main(String [] args){
+		UseLambadaCal10 C=new UseLambadaCal10();
+		C.result(12,23);
+	}
+}
